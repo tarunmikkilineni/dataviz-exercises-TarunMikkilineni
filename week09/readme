@@ -1,1 +1,15 @@
+# Lab 09 – World Happiness Dashboard
 
+## Objective
+Create and publish an interactive dashboard using Streamlit and Plotly.
+
+## Additional Chart
+I added a diverging horizontal bar chart comparing each country's happiness score with the dataset average of 5.81.
+
+- Blue represents above-average happiness scores.
+- Red represents below-average happiness scores.
+- White represents scores close to the average.
+- A dashed vertical line and annotation indicate the meaningful midpoint.
+
+## Published Dashboard
+Streamlit URL:  https://dataviz-exercises-tarunmikkilineni-pzfzcqgen8gcthccxkwhzh.streamlit.app/ 
