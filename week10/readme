@@ -1,1 +1,39 @@
+# Lab 10 – CO₂ Emissions Dashboard
 
+## Objective
+Create and publish an interactive CO₂ emissions dashboard using Streamlit and Plotly, focusing on filters and interactivity.
+
+## Additional Features
+I added three dynamic KPI metrics above the existing charts:
+
+- Total CO₂ emissions across selected countries in the last selected year.
+- Percentage change in total CO₂ emissions between the first and last selected years.
+- Country with the highest total CO₂ emissions in the last selected year.
+
+## Interactive Filters
+- Region selection.
+- Country multiselect based on the selected region.
+- Year range slider.
+- Metric selection between total CO₂ emissions and CO₂ per capita.
+
+## Visualizations
+- Interactive line chart showing CO₂ emissions over time.
+- Horizontal bar chart ranking selected countries in the last selected year.
+
+The KPI metrics update according to the selected countries and year range. Both charts respond dynamically to the filters and metric selection.
+
+## Tools Used
+- Python
+- Pandas
+- Plotly
+- Streamlit
+- GitHub
+
+## Data Source
+Our World in Data – CO₂ Emissions.
+
+## Published Dashboard
+Streamlit URL: https://dataviz-exercises-tarunmikkilineni-iznzgtxccwqkhtlzduraow.streamlit.app/
+
+## Conclusion
+The dashboard was successfully deployed on Streamlit Community Cloud. All three KPI metrics, interactive filters and visualizations were tested successfully.
